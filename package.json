@@ -27,9 +27,9 @@
     "react-hook-form": "7.60.0"
   },
   "devDependencies": {
-    "@babel/core": "7.28.0",
-    "@babel/preset-env": "7.28.0",
-    "@babel/preset-react": "7.27.1",
+    "@babel/core": "8.1.9",
+    "@babel/preset-env": "8.1.5",
+    "@babel/preset-react": "8.1.5",
     "@testing-library/react": "14.3.1",
     "babel-jest": "29.7.0",
     "cypress": "13.17.0",
